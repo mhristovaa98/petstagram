@@ -1,0 +1,12 @@
+{% extends 'shared/base.html' %}
+
+{% block content %}
+
+    <div class="container">
+        <div class="col-9">
+
+           {% include 'common/pet-photo.html' with show_comments=True %}
+
+        </div>
+    </div>
+{% endblock %}
